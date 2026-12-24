@@ -1,13 +1,7 @@
-# Parth & Mansi — Wedding Storybook Invitation (GitHub Pages Ready)
+# Parth & Mansi — Wedding Invitation
 
-## Quick Publish Steps on GitHub Pages (Free)
-1. Create a new **Public** repository on GitHub (for example: `parth-mansi-wedding`).
-2. Unzip this package and upload `index.html`, `og-preview.jpg`, and `.nojekyll` to the root of your repository.
-3. Go to **Settings -> Pages -> Build and deployment -> Source: Deploy from a branch -> Branch: `main` / `/ (root)` -> Save**.
-4. Wait ~1 minute for your live link: `https://<your-username>.github.io/<repo-name>/`
-
-## Important Tip for Instant WhatsApp Link Preview
-Once your GitHub Pages link is live, open `index.html` on GitHub (Edit icon) and replace the two `content="og-preview.jpg"` lines in `<head>` with your full HTTPS image URL:
-`content="https://<your-username>.github.io/<repo-name>/og-preview.jpg"`
-
-Then forward your link on WhatsApp — the title, description, and Varmala preview card will appear automatically!
+## Ready to Deploy to GitHub Pages (Google Sheets RSVP Already Connected!)
+1. Extract this ZIP file.
+2. Upload `index.html`, `og-preview.jpg`, and `.nojekyll` to the root of your `parth-mansi-wedding` repository (replacing any older `index.html`).
+3. In GitHub, go to **Settings -> Pages**, choose **Deploy from a branch -> main / (root)**, and click **Save**.
+4. Share your live link (`https://<your-username>.github.io/parth-mansi-wedding/`) on WhatsApp — guests can scratch the wedding date immediately, explore **Our Journey** whenever they'd like, see exact directions for both homes and Umang Party Plot, and submit RSVPs straight into your Google Sheet!
